@@ -1,0 +1,39 @@
+/* --- Variables CSS para Theming (Modo Claro y Oscuro) --- */
+:root {
+    --primary-color: #5b6c87;
+    --accent-color: #c6d8d3;
+    --bg-color: #F0F4F8;
+    --text-color: #2A323C;
+    --card-bg-color: #ffffff;
+    --border-color: #e0e4e8;
+    --subtle-bg-color: #e9ecf0;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --completed-color: #8c98a9;
+    --danger-color: #e05e5e;
+    --warning-color: #f7a43f;
+    --hover-color: #dbe2e9;
+}
+
+body.dark-mode {
+    --primary-color: #c6d8d3;
+    --accent-color: #5b6c87;
+    --bg-color: #2A323C;
+    --text-color: #d4e0e8;
+    --card-bg-color: #3b4554;
+    --border-color: #5b6c87;
+    --subtle-bg-color: #353d4a;
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    --completed-color: #9ea9bb;
+    --danger-color: #ff8c8c;
+    --warning-color: #ffc977;
+    --hover-color: #4b5563;
+}
+
+/* --- Reset Básico y Estilos Globales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ... (TODO EL RESTO DE TU CSS igual al original) ... */
